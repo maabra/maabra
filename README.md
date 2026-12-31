@@ -4,4 +4,4 @@
 
 <h3 align="center"><a href="https://maabra.github.io/portfolio/">Open my head</a></h3>
 
-<p align="center">I write software, in Premantura. Every slice is something I made. On the site you can play with it.</p>
+<p align="center">I write software, in Premantura. Every slice is something I made. Check it out!</p>
